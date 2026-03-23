@@ -1,0 +1,185 @@
+/* ============================= */
+/* ESTILOS GENERALES DE TODA LA WEB */
+/* ============================= */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+/* Bloques generales de la página */
+.bloque {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Títulos */
+.titulo-principal {
+  color: darkblue;
+  text-align: center;
+  margin-top: 0;
+}
+
+.subtitulo-seccion {
+  color: darkred;
+}
+
+/* Línea horizontal */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #d0d0d0;
+  margin: 20px 0;
+}
+
+/* Listas generales */
+ul,
+ol {
+  padding-left: 25px;
+}
+
+/* Pie de página */
+.footer-web {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ============================= */
+/* ENLACES */
+/* ============================= */
+
+/* Enlaces tipo botón */
+.enlace-boton {
+  border: 2px solid gray;
+  padding: 6px 10px;
+  text-decoration: none;
+  border-radius: 6px;
+  color: darkblue;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 3px 0;
+}
+
+/* Efecto hover */
+.enlace-boton:hover {
+  background-color: #e6e6e6;
+}
+
+/* Enlaces externos */
+.enlace-externo {
+  border: 2px solid gray;
+  padding: 4px 8px;
+  text-decoration: none;
+  border-radius: 6px;
+  color: darkblue;
+  display: inline-block;
+  margin: 3px 0;
+}
+
+.enlace-externo:hover {
+  background-color: #e6e6e6;
+}
+
+/* ============================= */
+/* ESTILOS ESPECÍFICOS DE WEB.HTML */
+/* ============================= */
+
+.palabra-destacada {
+  color: purple;
+  font-weight: bold;
+  background-color: #efe0ff;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.video-coro {
+  width: 50%;
+  height: 315px;
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.parrafo-video {
+  background-color: #e6f2ff;
+  color: #003366;
+  padding: 10px;
+  border-left: 5px solid steelblue;
+}
+
+.parrafo-voces {
+  background-color: #fff4cc;
+  color: #5a4300;
+  padding: 10px;
+  border-left: 5px solid goldenrod;
+}
+
+/* Solo afecta a la lista concreta de voces */
+.lista-voces .item-voz {
+  color: darkgreen;
+  background-color: #eafaea;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* ============================= */
+/* ESTILOS ESPECÍFICOS DE FORMULARIO */
+/* ============================= */
+
+.formulario-coro {
+  max-width: 700px;
+}
+
+.label-formulario {
+  font-weight: bold;
+}
+
+.campo-texto,
+.campo-fecha,
+.campo-password,
+.selector-formulario,
+.area-texto {
+  width: 100%;
+  max-width: 500px;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.boton-enviar {
+  background-color: darkblue;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.boton-enviar:hover {
+  background-color: navy;
+}
+
+.opcion-radio,
+.opcion-checkbox {
+  width: auto;
+  margin-right: 6px;
+}
+
+/* ============================= */
+/* AJUSTES DEL MENÚ */
+/* ============================= */
+
+.lista-menu .item-menu {
+  margin-bottom: 12px;
+}

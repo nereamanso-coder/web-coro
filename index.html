@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Indica que el documento está escrito en HTML5 -->
+
+<html lang="es">
+<!-- Empieza la página HTML y dice que el idioma es español -->
+
+<head>
+  <!-- Aquí van los datos de configuración de la página, no lo que se ve directamente -->
+
+  <meta charset="UTF-8" />
+  <!-- Permite usar tildes, ñ y caracteres especiales correctamente -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Hace que la página se adapte mejor a móviles y pantallas pequeñas -->
+
+  <title>Menú principal de la web del coro</title>
+  <!-- Título único y descriptivo de la página, el que aparece en la pestaña del navegador -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Conecta este HTML con tu archivo CSS para aplicar estilos -->
+</head>
+
+<body>
+  <!-- Aquí empieza todo el contenido visible de la página -->
+
+  <header class="bloque">
+    <!-- Cabecera de la página -->
+    <!-- header sirve para identificar la parte superior o introductoria -->
+
+    <h1 class="titulo-principal">Menú principal</h1>
+    <!-- h1 es el título principal de la página -->
+    <!-- Solo debe haber uno por página -->
+
+    <p>Desde aquí puedes ir a mi Web o al Formulario.</p>
+    <!-- Pequeña explicación de para qué sirve esta página -->
+  </header>
+
+  <hr>
+  <!-- Línea horizontal para separar visualmente bloques -->
+
+  <main>
+    <!-- main indica cuál es el contenido principal de la página -->
+
+    <nav class="bloque" aria-label="Navegación principal">
+      <!-- nav identifica una zona de navegación -->
+      <!-- aria-label sirve para describir mejor este menú en accesibilidad -->
+
+      <h2 class="subtitulo-seccion">Opciones disponibles</h2>
+      <!-- h2 es un subtítulo dentro del contenido principal -->
+
+      <ul class="lista-menu">
+        <!-- ul crea una lista no ordenada -->
+
+        <li class="item-menu">
+          <!-- li es un elemento de la lista -->
+          <a class="enlace-boton" href="web.html">Ir a mi Web</a>
+          <!-- a crea un enlace -->
+          <!-- href indica a qué página lleva -->
+        </li>
+
+        <li class="item-menu">
+          <a class="enlace-boton" href="formulario.html">Ir al Cuestionario</a>
+        </li>
+      </ul>
+    </nav>
+  </main>
+
+  <hr>
+
+  <footer class="bloque footer-web">
+    <!-- footer identifica el pie de página -->
+
+    <p>Proyecto de Diseño de Interacción - HTML</p>
+    <!-- Texto final de cierre -->
+  </footer>
+</body>
+</html>

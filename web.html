@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- Indica que el documento está escrito en HTML5 -->
+
+<html lang="es">
+<!-- Empieza la página HTML y marca el idioma -->
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Permite mostrar bien caracteres como tildes y ñ -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Hace que la web se adapte a distintos tamaños de pantalla -->
+
+  <title>Web del coro: voces, vídeo y recursos</title>
+  <!-- Título único y descriptivo de esta página -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Conecta con el archivo CSS -->
+</head>
+
+<body id="top">
+  <!-- body contiene todo lo visible -->
+  <!-- id="top" sirve para poder volver arriba con un enlace -->
+
+  <header class="bloque">
+    <!-- Cabecera principal de la web -->
+
+    <h1 class="titulo-principal">Mi Coro</h1>
+    <!-- Título principal de esta página -->
+
+    <p class="parrafo-intro">
+      Una web sencilla para entender las voces corales y un ejemplo de video del coro.
+    </p>
+    <!-- Texto introductorio -->
+
+    <p>
+      <a class="enlace-boton" href="index.html">
+        <span>⬅</span>
+        <!-- span sirve para agrupar una pequeña parte del texto o símbolo -->
+        <span>Volver al menú principal</span>
+      </a>
+    </p>
+  </header>
+
+  <hr>
+
+  <nav class="bloque" aria-label="Menú de secciones de la web del coro">
+    <!-- Menú interno para moverse por las secciones de esta misma página -->
+
+    <h2 class="subtitulo-seccion">Menú de secciones</h2>
+
+    <ul class="lista-menu">
+      <li class="item-menu"><a class="enlace-boton" href="#seccion-video">Vídeo del coro</a></li>
+      <!-- Este enlace lleva a una sección de la misma página -->
+
+      <li class="item-menu"><a class="enlace-boton" href="#seccion-voces">Tipos de voz</a></li>
+      <li class="item-menu"><a class="enlace-boton" href="#seccion-enlaces">Enlaces útiles</a></li>
+      <li class="item-menu"><a class="enlace-boton" href="#seccion-tabla">Tabla de voces</a></li>
+    </ul>
+
+    <p><a class="enlace-boton" href="formulario.html">Ir al Cuestionario</a></p>
+  </nav>
+
+  <hr>
+
+  <main>
+    <!-- main marca el contenido principal -->
+
+    <section id="seccion-video" class="bloque">
+      <!-- section sirve para dividir la página en apartados -->
+      <!-- id permite enlazar directamente a esta sección -->
+
+      <h2 class="subtitulo-seccion">Vídeo del coro</h2>
+
+      <p class="parrafo-video">
+        Aquí os incrusto un video para que veais y escucheis a un coro 
+        <span class="palabra-destacada">semi-profesional</span>.
+      </p>
+
+      <iframe
+        class="video-coro"
+        src="https://www.youtube.com/embed/BxZ99aywFDA"
+        title="Vídeo de un coro semi-profesional cantando"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+      <!-- iframe incrusta contenido externo, en este caso un vídeo de YouTube -->
+      <!-- title describe claramente qué contiene el iframe -->
+
+      <p>
+        <a class="enlace-boton" href="#top">
+          <span>⬆</span>
+          <span>Volver arriba</span>
+        </a>
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="seccion-voces" class="bloque">
+      <h2 class="subtitulo-seccion">Tipos de voz en un coro</h2>
+
+      <p class="parrafo-voces">
+        Esto es una <strong>lista ordenada</strong>.
+        En un coro mixto suele haber estas voces:
+      </p>
+      <!-- strong sirve para dar importancia a una palabra o texto -->
+
+      <ol class="lista-voces">
+        <!-- ol crea una lista ordenada, con números -->
+
+        <li class="item-voz"><strong>Soprano</strong>: voz aguda femenina (normalmente lleva melodías agudas).</li>
+        <li class="item-voz"><strong>Alto</strong>: voz femenina más grave (armoniza y da cuerpo).</li>
+        <li class="item-voz"><strong>Tenor</strong>: voz aguda masculina (suele ir por encima de los bajos).</li>
+        <li class="item-voz"><strong>Bajo</strong>: voz grave masculina (sostiene la base armónica).</li>
+      </ol>
+    </section>
+
+    <hr>
+
+    <section id="seccion-enlaces" class="bloque">
+      <h2 class="subtitulo-seccion">Enlaces útiles</h2>
+
+      <p>Estos son <strong>enlaces externos</strong>.</p>
+
+      <ul>
+        <li><a class="enlace-externo" href="https://www.youtube.com" target="_blank">YouTube</a></li>
+        <li><a class="enlace-externo" href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">Guía HTML (MDN)</a></li>
+        <li><a class="enlace-externo" href="https://es.wikipedia.org/wiki/Coro" target="_blank">Qué es un coro (Wikipedia)</a></li>
+      </ul>
+      <!-- target="_blank" abre el enlace en otra pestaña -->
+    </section>
+
+    <hr>
+
+    <section id="seccion-tabla" class="bloque">
+      <h2 class="subtitulo-seccion">Tabla: resumen de voces</h2>
+
+      <p>
+        Esto es una tabla que resume de forma visual las tipologías de las voces.
+      </p>
+
+      <table border="1">
+        <!-- table crea una tabla -->
+        <!-- border="1" pone un borde simple -->
+
+        <thead>
+          <!-- thead agrupa la fila de encabezados de la tabla -->
+          <tr>
+            <!-- tr significa fila -->
+            <th>Voz</th>
+            <!-- th significa celda de encabezado -->
+            <th>Rango (idea general)</th>
+            <th>Función en el coro</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <!-- tbody agrupa el cuerpo principal de la tabla -->
+          <tr>
+            <td>Soprano</td>
+            <!-- td significa celda normal -->
+            <td>Aguda</td>
+            <td>Melodías altas / brillo</td>
+          </tr>
+          <tr>
+            <td>Alto</td>
+            <td>Media-grave</td>
+            <td>Armonía y soporte</td>
+          </tr>
+          <tr>
+            <td>Tenor</td>
+            <td>Media-aguda</td>
+            <td>Armonía alta masculina</td>
+          </tr>
+          <tr>
+            <td>Bajo</td>
+            <td>Grave</td>
+            <td>Base armónica</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer class="bloque footer-web">
+    <p>Fin de la web del coro.</p>
+    <p>
+      <a class="enlace-boton" href="index.html">Menú</a>
+      |
+      <a class="enlace-boton" href="formulario.html">Cuestionario</a>
+    </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- Indica que el documento está escrito en HTML5 -->
+
+<html lang="es">
+<!-- La página está en español -->
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Permite escribir bien tildes y caracteres especiales -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Ayuda a que la página sea adaptable a pantallas pequeñas -->
+
+  <title>Formulario del coro para nuevas personas participantes</title>
+  <!-- Título único y descriptivo de la página -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Une la página con el archivo CSS -->
+</head>
+
+<body>
+  <header class="bloque">
+    <!-- Cabecera de la página -->
+
+    <h1 class="titulo-principal">Cuestionario del coro</h1>
+    <!-- Título principal -->
+
+    <p>
+      <a class="enlace-boton" href="index.html">
+        <span>⬅</span>
+        <span>Volver al menú principal</span>
+      </a>
+    </p>
+
+    <p><a class="enlace-boton" href="web.html">Ir a la Web del coro</a></p>
+  </header>
+
+  <hr>
+
+  <main>
+    <!-- Contenido principal -->
+
+    <section class="bloque">
+      <!-- Apartado principal del formulario -->
+
+      <h2 class="subtitulo-seccion">Formulario de inscripción e información musical</h2>
+      <!-- Subtítulo de esta sección -->
+
+      <form class="formulario-coro" action="index.html">
+        <!-- form crea el formulario -->
+        <!-- action indica a qué página va cuando se envía -->
+
+        <label class="label-formulario" for="nombre">Nombre completo:</label><br>
+        <!-- label pone el texto que describe el campo -->
+        <!-- for="nombre" conecta el label con el input que tiene id="nombre" -->
+
+        <input class="campo-texto" type="text" id="nombre" name="nombre" required>
+        <!-- input type="text" crea un campo de texto -->
+        <!-- id conecta con label -->
+        <!-- name identifica el dato -->
+        <!-- required hace que sea obligatorio -->
+        <br><br>
+
+        <label class="label-formulario" for="fecha">Fecha de nacimiento:</label><br>
+        <input class="campo-fecha" type="date" id="fecha" name="fecha">
+        <!-- type="date" crea un campo de fecha -->
+        <br><br>
+
+        <label class="label-formulario" for="voz">Voz principal:</label><br>
+        <select class="selector-formulario" id="voz" name="voz" required>
+          <!-- select crea un desplegable -->
+          <option value="">-- Elige una opción --</option>
+          <!-- option es una opción dentro del desplegable -->
+          <option value="soprano">Soprano</option>
+          <option value="alto">Alto</option>
+          <option value="tenor">Tenor</option>
+          <option value="bajo">Bajo</option>
+        </select>
+        <br><br>
+
+        <fieldset>
+          <!-- fieldset agrupa campos relacionados -->
+
+          <legend>¿Tienes experiencia cantando en coro?</legend>
+          <!-- legend pone el título del grupo de opciones -->
+
+          <input class="opcion-radio" type="radio" id="exp_si" name="experiencia" value="si" checked>
+          <!-- radio permite elegir solo una opción -->
+          <!-- los radios deben compartir el mismo name -->
+          <label for="exp_si">Sí</label><br>
+
+          <input class="opcion-radio" type="radio" id="exp_no" name="experiencia" value="no">
+          <label for="exp_no">No</label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+          <legend>¿Qué días podrías ensayar?</legend>
+
+          <input class="opcion-checkbox" type="checkbox" id="lunes" name="dia_lunes" value="lunes">
+          <!-- checkbox permite marcar varias opciones -->
+          <label for="lunes">Lunes</label><br>
+
+          <input class="opcion-checkbox" type="checkbox" id="miercoles" name="dia_miercoles" value="miercoles">
+          <label for="miercoles">Miércoles</label><br>
+
+          <input class="opcion-checkbox" type="checkbox" id="viernes" name="dia_viernes" value="viernes">
+          <label for="viernes">Viernes</label>
+        </fieldset>
+        <br>
+
+        <label class="label-formulario" for="clave">Clave del coro:</label><br>
+        <input class="campo-password" type="password" id="clave" name="clave">
+        <!-- type="password" oculta lo que se escribe -->
+        <br><br>
+
+        <label class="label-formulario" for="comentarios">Comentarios adicionales:</label><br>
+        <textarea class="area-texto" id="comentarios" name="comentarios" rows="4" cols="40"
+          placeholder="Por ejemplo: tesitura, disponibilidad, canciones favoritas..."></textarea>
+        <!-- textarea sirve para escribir un texto largo -->
+        <!-- placeholder muestra un ejemplo dentro del campo -->
+        <br><br>
+
+        <input class="boton-enviar" type="submit" value="Enviar cuestionario">
+        <!-- submit crea el botón para enviar el formulario -->
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer class="bloque footer-web">
+    <p>
+      <a class="enlace-boton" href="index.html">Menú</a>
+      |
+      <a class="enlace-boton" href="web.html">Mi Web</a>
+    </p>
+  </footer>
+</body>
+</html>
